@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOS ANIMAIS | Apoio Humanitário e Resgate</title>
+    <link rel="stylesheet" href="../css/style.css">  
+    <script src="/js/script.js" defer></script>
+</head>
+<body>  
+    <header>
+         <!--Logo-->
+        <div class="logo-container"> 
+        <picture>
+        <source media="(max-width: 300px)" 
+                srcset="../media/logo-mobile-sm.png"> 
+                
+        <source media="(max-width: 800px)" 
+                srcset="../media/sosanimais.jpg">
+                
+        <img src="../media/sosanimais.jpg" 
+             alt="Logo SOS ANIMAIS" 
+             class="logo">
+        </picture>
+    <!--Título inicial-->
+    <h1>SOS ANIMAIS</h1>
+</div>
+        <!--Navegação do home e opções-->
+        <nav class="main-nav">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+                <li><a href="voluntariado.html">Inscreva-se</a></li>
+                <li><a href="contato.html">Contato e Dúvidas</a></li>
+                <li><a href="doacoes.html" class="botao-doar">Doações</a></li> 
+            </ul>
+        </nav>
+    </header>
+    <main id="main-content" class="contatogeral">
+        <!--Contato e dúvidas / Como entrar em contato conosco-->
+          <section class="contato-informacoes">
+            <h2>Contato e Dúvidas</h2>
+            <p>Estamos aqui para ajudar!<br>
+            Se você tiver alguma dúvida ou precisar de mais informações sobre nossos projetos e como você pode contribuir, não hesite em entrar em contato conosco.</p>
+            <br>
+            <h3>Formas de Contato</h3>
+            <ul>
+                <li>Email: fundacao@sosanimal.com.br</li>
+                <li>Telefone: (11) 1234-5678</li>
+                <li>Endereço: Rua da Solidariedade, 123, São Paulo, SP</li>
+            </ul>
+          </section>
+        <!--Resgate Brasil entra em contato com o solicitante -->
+          <section id="form-contato">
+            <h2>Nós também entramos em contato:</h2>
+            <p>Se preferir, preencha o formulário abaixo e nossa equipe entrará em contato o mais breve possível.</p>
+            <br>
+            <form action="#" method="post">
+    
+                 <div class="form-group">
+                 <label for="nome">Nome:</label>
+                 <input type="text" id="nome" name="nome" required>
+                 </div>
+    
+                 <div class="form-group">
+                 <label for="email">Email:</label>
+                 <input type="email" id="email" name="email" required>
+                 </div>
+
+                 <div class="form-group">
+                 <label for="assunto">Assunto:</label>  
+                 <input type="text" id="assunto" name="assunto" required>
+                 </div> 
+
+                 <div class="form-group">
+                 <label for="mensagem">Mensagem Detalhada:</label>
+                 <textarea id="mensagem" name="mensagem" rows="6" required></textarea>
+                 </div>
+
+                 <div class="form-group">
+                    <label for="anexo">Anexar arquivo (opcional):</label>   
+                    <input type="file" id="anexo" name="anexo" accept=".jpg,.jpeg,.png,.pdf">
+
+                <button type="submit">Enviar</button>
+            </form>
+
+          </section>
+
+        </main>
+        
+            <!--Rodapé com redes sociais-->
+<footer>
+    <nav class="links-uteis">
+        <a href="transparencia.html">Transparência</a>
+        <span>|</span>
+        <a href="privacidade.html">Política de Privacidade</a>
+        <span>|</span>
+        <a href="contato.html">Central de Dúvidas</a>
+    </nav>
+    
+    <address>
+        Email: <a href="mailto:contato@sosanimal.org">contato@sosanimal.org</a> | 
+        Emergências: (11) 9999-9999
+    </address>
+    
+    <p>&copy; 2025 SOS ANIMAIS. Todos os direitos reservados.</p>
+    
+    <nav class="redes-sociais">
+        <a href="#" aria-label="Facebook"><img src="../media/facebookLogo.jpg" alt="Facebook" width="20px"></a>
+        <a href="#" aria-label="Twitter"><img src="../media/twitterLogo.jpg" alt="Twitter" width="20px"></a>
+        <a href="#" aria-label="Instagram"><img src="../media/instagramLogo.jpg" alt="Instagram" width="20px"></a>
+    </nav>
+</footer>
